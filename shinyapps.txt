@@ -1,0 +1,8 @@
+# ==============================================================================
+# Live Deployment Link
+# ------------------------------------------------------------------------------
+# This app is hosted on shinyapps.io via the Posit (formerly RStudio) platform.
+# Click the link below to access the live interactive dashboard.
+# ==============================================================================
+
+https://kamleshhhkale.shinyapps.io/project/
